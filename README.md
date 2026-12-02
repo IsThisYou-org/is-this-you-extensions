@@ -1,2 +1,2 @@
-# is-this-you-extension
+# is-this-you-extensions
 Is This You - Browser Extensions
